@@ -9,13 +9,18 @@ on make.fun: the strongest checkers engine in 4 KB of Python.
 
 ## The engine
 
-`main.py` (2,596 bytes) is the whole engine: bitboard move generation with
+`main.py` (3,300 bytes) is the whole engine: bitboard move generation with
 compulsory multi-jumps, alpha-beta search with a transposition table, killer
 moves and a history table, iterative deepening to a fixed node budget, and a
 material + piece-square evaluation. Deterministic: search is sized by nodes,
 never by a clock, and no unseeded randomness, so a replay plays the same
 moves. It plays through the env at `MAKEFUN_ENV_URL`, up to 24 games a trial
 against the house ladder.
+
+## Local gauntlet (packed `main.py`, kit practice instances)
+
+- Instance 2: 7 won, 9 drawn, 8 lost — Elo 1205, 24/24 games, no timeouts
+- Instance 3: 6 won, 7 drawn, 11 lost — Elo 1141, 24/24 games, no timeouts
 
 ## Layout
 
